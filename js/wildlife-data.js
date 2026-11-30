@@ -21,7 +21,6 @@ const wildlifeStories = [
   {
     images: [
       "images/wildlife/18 Dog.jpg",
-      "images/wildlife/18.5.jpg",
     ],
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
@@ -71,7 +70,6 @@ const wildlifeStories = [
   {
     images: [
       "images/wildlife/17 Dog.jpg",
-      "images/wildlife/17.5.jpg",
     ],
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
