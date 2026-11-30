@@ -20,6 +20,16 @@
 const wildlifeStories = [
   {
     images: [
+      "images/wildlife/18 Dog.jpg",
+      "images/wildlife/18.5.jpg",
+    ],
+    alt: "Replace with a description of this photograph for screen readers",
+    meta: "Saemangeum and Daejangdo",
+    title: "Common Gulls Above",
+    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+  },
+  {
+    images: [
       "images/wildlife/13 Common Gull.jpg",
       "images/wildlife/13.5.jpg",
     ],
