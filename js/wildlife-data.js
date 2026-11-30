@@ -23,9 +23,9 @@ const wildlifeStories = [
       "images/wildlife/18 Dog.jpg",
     ],
     alt: "Replace with a description of this photograph for screen readers",
-    meta: "Saemangeum and Daejangdo",
-    title: "Common Gulls Above",
-    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+    meta: "Awon Hanok",
+    title: "Hanok Dog",
+    text: "The dog has been there for nearly 16 years.",
   },
   {
     images: [
