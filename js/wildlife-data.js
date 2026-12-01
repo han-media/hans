@@ -25,7 +25,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Awon Hanok",
     title: "Hanok Dog",
-    text: "The dog has been there for nearly 16 years.",
+    text: "The dog has been there for nearly 13 years.",
   },
   {
     images: [
