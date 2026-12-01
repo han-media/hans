@@ -35,7 +35,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Common Gulls Above",
-    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+    text: "",
   },
   {
     images: [
@@ -55,7 +55,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Vega Gull Riding the Wind",
-    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+    text: "",
   },
   {
     images: [
@@ -65,7 +65,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Stoic Japanese Cormorant",
-    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+    text: "",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Yubudo Island holds a small village .",
+    text: "Yubudo Island holds a small village . {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}",
   },
   {
     images: [
@@ -95,7 +95,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Oriental Magpie on a Wire",
-    text: "Circling above the Chesapeake & Ohio Canal National Historical Park was a kettle of Turkey Vultures. Luckily for me, the vultures swooped down low enough for me to snag these photos.",
+    text: "",
   },
   {
     images: [
