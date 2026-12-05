@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Yubudo Island holds a small village . {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}",
+    text: "Next to Grandpa's island in the Seocheon Getbol, is the main Yubudo Island. It has a population of around 80 people living  {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}",
   },
   {
     images: [
@@ -85,7 +85,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Gulls Near Grandpa's Island",
-    text: "Sitting off the coast next to a Hyundai Factory and S-Oil storage facility, we saw a small boat enter into the horizon. We entered into the boat and as we rode to visit Grandpa's island, we passed by the local gulls, some who even glided near the top of the boat.",
+    text: "Sitting off the coast, beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls, some gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall, when endangered birds use the land as a key migration hub.",
   },
   {
     images: [
@@ -95,7 +95,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Oriental Magpie on a Wire",
-    text: "",
+    text: "My mom told me that hearing the Oriental Magpie (까치) call signals that a welcome guest is on their way. This felt true, as shortly after taking these photos, I spent time with my cousin Hyemin, who reached out while preparing to leave for a working holiday in Australia.",
   },
   {
     images: [
@@ -104,7 +104,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Daurian Redstart",
-    text: "When arriving in Gunsan, I . Leaving my luggage by a bush, I took a quick photo of a Daurian Redstart before it flew away.",
+    text: "Upon arriving in Gunsan, I walked the streets of what many Koreans would call a 시골, or rural city. The city has an almost anachronistic mix of modern development with pockets that retain the feel of the 2000s. Leaving my luggage beside a bush, I quickly snapped a photo of a Daurian Redstart before it flew away.",
   },
   {
     images: [
