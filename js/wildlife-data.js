@@ -35,7 +35,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Common Gulls Above",
-    text: "",
+    text: "On the way to hike the Daejangdo Peak Loop, I watched as flocks of birds flew across the sky. The weather was cloudy, with small chunks of hail falling around us. Looking down from the peak, you could see a light fog shrouding the islands which created the perfect backdrop to photograph these Common Gulls.",
   },
   {
     images: [
@@ -65,7 +65,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Stoic Japanese Cormorant",
-    text: "",
+    text: "After getting the local Gamtae hotteok in Jangjado (a sweet Korean pancake wrapped in seaweed), I hiked the Daejangdo Peak Loop with my sister and father. On the way to the trail, I spotted a Japanese cormorant perched on a floating platform.",
   },
   {
     images: [
