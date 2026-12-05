@@ -55,7 +55,7 @@ const wildlifeStories = [
     alt: "Vega Gull Riding the Wind",
     meta: "Saemangeum and Daejangdo",
     title: "Vega Gull Riding the Wind",
-    text: "On the northern side of the Saemangeum project, I met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glide in the heavy winds, I thought to how choices made decades ago shape the challenges faced today.",
+    text: "On the northern side of the Saemangeum project, I met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glide in the heavy winds, I thought to how choices made decades ago can shape the challenges of today.",
   },
   {
     images: [
