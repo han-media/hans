@@ -45,7 +45,7 @@ const wildlifeStories = [
     alt: "Crows of Saemangeum",
     meta: "Saemangeum and Daejangdo",
     title: "Crows of Saemangeum",
-    text: "In 1991, construction began on a massive seawall to reclaim land off the coast of Gunsan. In Korea, magpies symbolize good news and visitors. Meanwhile, their counterpart, crows (까마귀), are associated with death and misfortune. This land was once a getbol that housed rich biodiversity and supported populations of endangered migratory birds. Almost poetically, following industrial development that destroyed the getbol, the only birds we could find were these Large-Billed Crows.",
+    text: "In 1991, construction began on a massive seawall to reclaim land off the coast of Gunsan. In Korea, magpies symbolize good news and visitors. Meanwhile, their counterpart, crows (까마귀), are associated with death and misfortune. This land was once a getbol that housed rich biodiversity and supported populations of endangered migratory birds. Almost poetically, following industrial development that destroyed the getbol, the only birds we could find remaining were these Large-Billed Crows.",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Yubudo's Dog",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking at me as I walked by.",
+    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years filming the getbol. While exploring the island, I came across a dog that immediately began barking as I walked by.",
   },
   {
     images: [
