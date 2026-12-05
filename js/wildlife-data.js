@@ -25,7 +25,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Awon Hanok",
     title: "Awon Hanok Dog",
-    text: "My mom pushed for the family to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also partly motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of an ONGYEOL singing bowl, we walked along the exhibits by Korean artist Oh Su-fan, where an aging dog, who had lived at the Awon Hanok for nearly 13 years, rested beside the paintings.",
+    text: "My mom really wanted to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of a singing bowl, we walked along the exhibits by Korean artist Oh Su-fan. At the gallery, an aging dog who had lived at the Awon Hanok for nearly 13 years rested beside the paintings.",
   },
   {
     images: [
@@ -55,7 +55,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Vega Gull Riding the Wind",
-    text: "",
+    text: "On the northern side of the Saemangeum project, we met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work, contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port while watching the Vega Gulls glide in the heavy winds, I wondered the right balance can be advocated for.",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking at me as I walked by.",
+    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking as I walked by.",
   },
   {
     images: [
