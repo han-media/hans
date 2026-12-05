@@ -25,7 +25,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Awon Hanok",
     title: "Awon Hanok Dog",
-    text: "My mom pushed for the family to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also partly motivated by the fact that BTS had filmed there). In between meditative tea sessions led by the ringing of a bell, we walked along the exhibits, where an aging dog, who had lived at the Awon Hanok for nearly 13 years, rested beside the paintings.",
+    text: "My mom pushed for the family to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also partly motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of an ONGYEOL singing bowl, we walked along the exhibits by Korean artist Oh Su-fan, where an aging dog, who had lived at the Awon Hanok for nearly 13 years, rested beside the paintings.",
   },
   {
     images: [
