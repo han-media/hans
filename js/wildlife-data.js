@@ -45,7 +45,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Crows of Saemangeum",
-    text: "In 1991, construction began on a large sea wall that would reclaim land off the coast of Gunsan. As I saw a rice field of land that was once a getbol as human intervention met nature. This land was once an important grounds for endangered migratory bird populations, but perhaps almost poetically, all the birds we saw were Large Black Crows scattered through the fields.",
+    text: "In 1991, construction began on a massive seawall to reclaim land off the coast of Gunsan. In Korea, whereas magpies symbolize good news and visitors, their counterpart, crows (까마귀), are associated with death and misfortune. This land was once a getbol that housed rich biodiversity and supported populations of endangered migratory birds. Almost poetically, following industrial development that destroyed the getbol, the only birds remaining are Large Black Crows.",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Next to Grandpa's island in the Seocheon Getbol, is the main Yubudo Island. It has a population of around 80 people living  {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}",
+    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking at me.",
   },
   {
     images: [
@@ -85,7 +85,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Gulls Near Grandpa's Island",
-    text: "Sitting off the coast, beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls, some gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall, when endangered birds use the land as a key migration hub.",
+    text: "Sitting off the coast, beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls, some gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall, when endangered birds use the getbol as a key migration hub.",
   },
   {
     images: [
@@ -95,7 +95,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Oriental Magpie on a Wire",
-    text: "My mom told me that hearing the Oriental Magpie (까치) call signals that a welcome guest is on their way. This felt true, as shortly after taking these photos, I spent time with my cousin Hyemin, who reached out while preparing to leave for a working holiday in Australia.",
+    text: "My mom told me that hearing the Oriental Magpie (까치) call signals that a welcome guest is on their way. This felt true, as shortly after taking these photos, I spent time with my cousin Hyemin, who visited us before leaving for a working holiday in Australia.",
   },
   {
     images: [
@@ -104,7 +104,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Daurian Redstart",
-    text: "Upon arriving in Gunsan, I walked the streets of what many Koreans would call a 시골, or rural city. The city has an almost anachronistic mix of modern development with pockets that retain the feel of the 2000s. Leaving my luggage beside a bush, I quickly snapped a photo of a Daurian Redstart before it flew away.",
+    text: "Upon arriving in Gunsan, I walked the streets of what many Koreans would call the 시골, or rural area. The city has an almost anachronistic mix of modern development with pockets that retain the feel of the 2000s. Leaving my luggage beside a bush, I quickly snapped a photo of a Daurian Redstart before it flew away.",
   },
   {
     images: [
