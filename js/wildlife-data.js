@@ -24,8 +24,8 @@ const wildlifeStories = [
     ],
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Awon Hanok",
-    title: "Hanok Dog",
-    text: "The dog has been there for nearly 13 years.",
+    title: "Awon Hanok Dog",
+    text: "My mom pushed for the family to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also partly motivated by the fact that BTS had filmed there). In between meditative tea sessions led by the ringing of a bell, we walked along the exhibits, where an aging dog, who had lived at the Awon Hanok for nearly 13 years, rested beside the paintings.",
   },
   {
     images: [
@@ -45,7 +45,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Crows of Saemangeum",
-    text: "In 1991, construction began on a massive seawall to reclaim land off the coast of Gunsan. In Korea, whereas magpies symbolize good news and visitors, their counterpart, crows (까마귀), are associated with death and misfortune. This land was once a getbol that housed rich biodiversity and supported populations of endangered migratory birds. Almost poetically, following industrial development that destroyed the getbol, the only birds remaining are Large Black Crows.",
+    text: "In 1991, construction began on a massive seawall to reclaim land off the coast of Gunsan. In Korea, magpies symbolize good news and visitors. Meanwhile, their counterpart, crows (까마귀), are associated with death and misfortune. This land was once a getbol that housed rich biodiversity and supported populations of endangered migratory birds. Almost poetically, following industrial development that destroyed the getbol, the only birds we could find were these Large-Billed Crows.",
   },
   {
     images: [
@@ -65,7 +65,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Stoic Japanese Cormorant",
-    text: "After getting the local Gamtae hotteok in Jangjado (a sweet Korean pancake wrapped in seaweed), I hiked the Daejangdo Peak Loop with my sister and father. On the way to the trail, I spotted a Japanese cormorant perched on a floating platform.",
+    text: "After getting the local Gamtae hotteok in Jangjado (a sweet Korean pancake wrapped in seaweed), I hiked the Daejangdo Peak Loop with my sister and father. On the way to the trail, I spotted this Japanese cormorant perched on a floating platform.",
   },
   {
     images: [
@@ -85,7 +85,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Gulls Near Grandpa's Island",
-    text: "Sitting on the coast beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls, some gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall, when endangered birds use the getbol as a key migration hub.",
+    text: "Sitting on the coast beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall as the getbol plays an important role in the migration of endangered birds.",
   },
   {
     images: [
