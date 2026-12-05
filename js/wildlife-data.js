@@ -25,7 +25,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Awon Hanok",
     title: "Awon Hanok Dog",
-    text: "My mom really wanted to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it may also have been motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of a singing bowl, we walked along the exhibits by Korean artist Oh Su-fan. At the gallery, an aging dog who had lived at the Awon Hanok for nearly 13 years rested underneath the paintings.",
+    text: "My mom really wanted to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it may also have been motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of a singing bowl, we walked along the exhibits by artist Oh Su-fan. At the gallery, an aging dog who had lived at Awon for nearly 13 years rested underneath the paintings.",
   },
   {
     images: [
@@ -55,7 +55,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Vega Gull Riding the Wind",
-    text: "On the northern side of the Saemangeum project, we met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work, contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glided in the heavy winds, I thought about how choices made decades ago shape challenges faced today.",
+    text: "On the northern side of the Saemangeum project, we met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work, contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glide in the heavy winds, I thought to how choices made decades ago shape the challenges faced today.",
   },
   {
     images: [
@@ -65,7 +65,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Saemangeum and Daejangdo",
     title: "Stoic Japanese Cormorant",
-    text: "After getting the local Gamtae hotteok in Jangjado (a sweet Korean pancake wrapped in seaweed), I hiked the Daejangdo Peak Loop with my sister and father. On the way to the trail, I spotted this Japanese cormorant perched on a floating platform.",
+    text: "After getting the local Gamtae hotteok in Jangjado (a sweet Korean pancake wrapped in seaweed), I hiked the Daejangdo Peak Loop with my sister and father. On the way to the trail, I spotted this Japanese Cormorant perched on a floating platform.",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking as I walked by.",
+    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years documenting the getbol. While exploring the island, I came across a dog that immediately began barking at me as I walked by.",
   },
   {
     images: [
@@ -86,6 +86,16 @@ const wildlifeStories = [
     meta: "Yubudo Island",
     title: "Gulls Near Grandpa's Island",
     text: "Sitting on the coast beside a Hyundai factory and an S-Oil storage facility, we watched as a small boat entered into view. Riding the boat to visit Grandpa's island, we passed local gulls gliding just above us. According to the boat's skipper, the area attracts bird watchers each fall as the getbol plays an important role in the migration of endangered birds.",
+  },
+  {
+    images: [
+      "images/wildlife/14 Oriental Magpie.jpg",
+      "images/wildlife/14.5.jpg",
+    ],
+    alt: "Replace with a description of this photograph for screen readers",
+    meta: "Gunsan, South Korea",
+    title: "Oriental Magpie on a Wire",
+    text: "My mom told me that hearing the Oriental Magpie's (까치) call signals that a welcome guest is on their way. This felt true, as shortly after taking these photos, I spent time with my cousin Hyemin, who visited us before leaving for a working holiday in Australia.",
   },
   {
     images: [
