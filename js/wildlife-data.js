@@ -89,17 +89,6 @@ const wildlifeStories = [
   },
   {
     images: [
-      "images/wildlife/X Grand.jpg",
-      "images/wildlife/X.1.jpg",
-      "images/wildlife/X.5.jpg",
-    ],
-    alt: "Replace with a description of this photograph for screen readers",
-    meta: "Gunsan, South Korea",
-    title: "Oriental Magpie on a Wire",
-    text: "TEST",
-  },
-  {
-    images: [
       "images/wildlife/14 Oriental Magpie.jpg",
       "images/wildlife/14.5.jpg",
     ],
