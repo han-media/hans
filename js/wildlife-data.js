@@ -89,13 +89,14 @@ const wildlifeStories = [
   },
   {
     images: [
-      "images/wildlife/14 Oriental Magpie.jpg",
-      "images/wildlife/14.5.jpg",
+      "images/wildlife/X Grand.jpg",
+      "images/wildlife/X.1.jpg",
+      "images/wildlife/X.5.jpg",
     ],
     alt: "Replace with a description of this photograph for screen readers",
     meta: "Gunsan, South Korea",
     title: "Oriental Magpie on a Wire",
-    text: "My mom told me that hearing the Oriental Magpie's (까치) call signals that a welcome guest is on their way. This felt true, as shortly after taking these photos, I spent time with my cousin Hyemin, who visited us before leaving for a working holiday in Australia.",
+    text: "TEST",
   },
   {
     images: [
