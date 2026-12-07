@@ -25,7 +25,7 @@ const wildlifeStories = [
     alt: "Awon Hanok Dog",
     meta: "Awon Hanok",
     title: "Awon Hanok Dog",
-    text: "My mom really wanted to visit Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it may also have been motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of a singing bowl, we walked along the exhibits by artist Oh Su-fan. At the gallery, an aging dog who had lived at Awon for nearly 13 years rested underneath the paintings.",
+    text: "My mom booked us a stay at the Awon Hanok, claiming it offered a more traditional experience compared to the larger Hanok Village in Jeonju (it was also likely motivated by the fact that BTS had filmed content there). In between meditative tea sessions led by the ringing of a singing bowl, we walked along the exhibits by artist Oh Su-fan. At the gallery, an aging dog who had lived at Awon for nearly 13 years rested underneath the paintings.",
   },
   {
     images: [
@@ -55,7 +55,7 @@ const wildlifeStories = [
     alt: "Vega Gull Riding the Wind",
     meta: "Saemangeum and Daejangdo",
     title: "Vega Gull Riding the Wind",
-    text: "On the northern side of the Saemangeum project, I met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glide in the heavy winds, I thought to how choices made decades ago can shape the challenges of today.",
+    text: "On the northern side of the Saemangeum project, I met the owners of Cafe Bieungdo. A middle-aged woman who lived in Gunsan her entire life shared the town's challenges. Due to lack of opportunities, many youth leave for Seoul to find work contributing to the town's decline. Meanwhile, industrialization efforts to revive the city like the Saemangeum Land Reclamation Project have caused the getbol to decay, leaving a rotten odor that can be smelled in the summer. Looking out from the port as Vega Gulls glide in the heavy winds, I thought to how choices made decades ago shape challenges faced today.",
   },
   {
     images: [
@@ -74,7 +74,7 @@ const wildlifeStories = [
     alt: "Yubudo's Dog",
     meta: "Yubudo Island",
     title: "Yubudo's Dog",
-    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a documentarian who previously worked with National Geographic and has spent the last 20 years filming the getbol. While exploring the island, I came across a dog that immediately began barking as I walked by.",
+    text: "Next to Grandpa's island in the Seocheon Getbol lies the larger Yubudo Island. With a population of around 80 people, it reminded me of the villages where I had volunteered in rural Puerto Rico and the Dominican Republic. Upon arrival, I met and interviewed {HYPERLINK(https://kr.canon/magazine/detail/9005)이종렬}, a Korean documentarian who has worked with National Geographic and spent the last 20 years filming the getbol. While exploring the island, I came across a dog that immediately began barking as I walked by.",
   },
   {
     images: [
@@ -104,7 +104,7 @@ const wildlifeStories = [
     alt: "Daurian Redstart",
     meta: "Gunsan, South Korea",
     title: "Daurian Redstart",
-    text: "Upon arriving in Gunsan, I walked the streets of what many Koreans would call a 시골, or rural area. The city has an almost anachronistic mix of modern development with pockets that retain the feel of the 2000s. Leaving my luggage beside a bush, I quickly snapped a photo of a Daurian Redstart before it flew away.",
+    text: "Upon arriving in Gunsan, I walked the streets of what many Koreans would call a 시골, or rural area. The city has an almost anachronistic mix of modern development with random artifacts of Korea's development from the 80's, 90's and 2000's. Leaving my luggage beside a bush, I quickly snapped a photo of a Daurian Redstart before it flew away.",
   },
   {
     images: [
